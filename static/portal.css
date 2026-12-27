@@ -290,3 +290,21 @@ span[data-cor="verde"]{background:#e3edd9;color:#3f5c2a}
 span[data-cor="amarelo"]{background:#f8ebc8;color:#7d5a0b}
 span[data-cor="vermelho"]{background:#f6dcd8;color:#97231f}
 span[data-cor="azul"]{background:#dde6ee;color:#274a6b}
+
+/* ===== Ajustes para celular ===== */
+@media (max-width: 600px) {
+  header { padding: .6rem .8rem; gap: .4rem .6rem; }
+  header .logo { flex: 1; }
+  header nav { order: 3; flex: 0 0 100%; flex-wrap: nowrap; overflow-x: auto; }
+  header nav button { flex: 0 0 auto; white-space: nowrap; }
+  #seletor-perfil { order: 1; }
+  header .sair { order: 2; }
+  main { margin: 1rem auto; padding: 0 .75rem; }
+  .boas-vindas h1, .titulo-pagina h1 { font-size: 1.7rem; }
+  .indicador { padding: 14px; }
+  .painel-card { min-width: 0; }
+  .atalhos-grid { grid-template-columns: 1fr 1fr; }
+  .lista > div { flex-wrap: wrap; }
+  .tabela-notas { padding: 10px; }
+  .linha-nota { min-width: 0; grid-template-columns: 2fr .6fr .6fr .7fr 1.4fr; gap: 6px; padding: 12px 0; font-size: 12px; }
+}
