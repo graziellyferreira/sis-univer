@@ -32,4 +32,4 @@ Com a evolução dos estudos e o aprofundamento dos conhecimentos em desenvolvim
 
 ## 📂 Primeira versão
 
-💻 [Ver a versão de terminal](primeira-versao)
+💻 [Ver a versão de terminal](sisterminal.py)
