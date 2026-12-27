@@ -32,4 +32,4 @@ Com a evolução dos estudos e o aprofundamento dos conhecimentos em desenvolvim
 
 ## 📂 Primeira versão
 
-💻 [Visualizar a versão inicial desenvolvida em Python (terminal)](versao-terminal)
+💻 [Ver a versão de terminal](primeira-versao)
