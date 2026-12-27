@@ -4,7 +4,7 @@ O **FaculConnect** é um sistema web desenvolvido para facilitar a rotina acadê
 
 A aplicação oferece funcionalidades para alunos, professores e administradores, promovendo uma experiência mais organizada, acessível e eficiente na gestão das atividades acadêmicas.
 
-🔗 **Repositório:** [Sistema Universitário](https://github.com/graziellyferreira/sis-univer.git)
+🔗 **Site:** [Acessar o FaculConnect](https://sis-univer.onrender.com) (o primeiro acesso pode demorar um pouco)
 
 ## 🎯 Objetivo
 
