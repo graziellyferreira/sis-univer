@@ -33,11 +33,18 @@ def pedidos():
         """SELECT p.id, p.numero_retirada, p.total, p.status, a.nome AS aluno
            FROM pedidos p JOIN alunos a ON a.id = p.aluno_id
            ORDER BY p.id DESC LIMIT 50""")
+    # busca os itens de todos os pedidos em uma consulta só
+    itens = {}
+    if lista:
+        marcas = ", ".join(["%s"] * len(lista))
+        for i in db.consultar(
+                f"""SELECT i.pedido_id, l.nome, i.quantidade FROM pedido_itens i
+                    JOIN lanches l ON l.id = i.lanche_id
+                    WHERE i.pedido_id IN ({marcas})""",
+                tuple(p["id"] for p in lista)):
+            itens.setdefault(i["pedido_id"], []).append(i)
     for p in lista:
-        p["itens"] = db.consultar(
-            """SELECT l.nome, i.quantidade FROM pedido_itens i
-               JOIN lanches l ON l.id = i.lanche_id WHERE i.pedido_id = %s""",
-            (p["id"],))
+        p["itens"] = itens.get(p["id"], [])
     return jsonify({"pedidos": lista, "status": opcoes_status()})
 
 
